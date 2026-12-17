@@ -193,10 +193,12 @@ void main() {
     test('supports prefix and substring matching', () {
       final prefixResults = Country.search('ger');
       expect(prefixResults.first, Country.germany);
-      expect(
-        prefixResults,
-        [Country.germany, Country.algeria, Country.niger, Country.nigeria],
-      );
+      expect(prefixResults, [
+        Country.germany,
+        Country.algeria,
+        Country.niger,
+        Country.nigeria,
+      ]);
 
       final containsResults = Country.search('land');
       expect(containsResults, contains(Country.poland));
